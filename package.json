@@ -1,0 +1,24 @@
+{
+  "name": "sonsuz-battle",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "dev:online": "node tools/dev-online.js",
+    "build": "vite build",
+    "server": "node server/index.js",
+    "start": "vite build && node server/index.js",
+    "test": "node --test tests/*.test.js",
+    "balance": "node tools/balance.js"
+  },
+  "dependencies": {
+    "@fontsource-variable/grandstander": "^6.0.1",
+    "@fontsource-variable/rubik": "^6.0.0",
+    "three": "^0.188.0",
+    "ws": "^8.23.4"
+  },
+  "devDependencies": {
+    "vite": "^8.4.6"
+  }
+}

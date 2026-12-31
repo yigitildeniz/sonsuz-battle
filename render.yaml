@@ -1,0 +1,13 @@
+# Render ücretsiz planı: oyun sayfası ve çevrimiçi sunucu tek adreste çalışır.
+services:
+  - type: web
+    name: sonsuz-battle
+    runtime: node
+    region: frankfurt
+    plan: free
+    buildCommand: npm ci --include=dev && npm run build
+    startCommand: node server/index.js
+    healthCheckPath: /
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
